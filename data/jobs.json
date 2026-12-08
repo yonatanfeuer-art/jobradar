@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-08T08:13:57.580032+00:00",
+  "generated_at": "2026-12-08T20:30:53.049453+00:00",
   "jobs": [
+    {
+      "id": "gr-754b83b43e54470609",
+      "company": "MongoDB",
+      "title": "Enterprise Account Executive, Growth",
+      "location": "Israel",
+      "posted_at": "2026-12-08T19:28:38+00:00",
+      "url": "https://www.mongodb.com/careers/job/",
+      "score": 99,
+      "israel": true,
+      "tags": [
+        "Enterprise",
+        "Strategic Accounts",
+        "Account Executive",
+        "Key Accounts",
+        "Partnerships"
+      ],
+      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
+      "source": "Greenhouse",
+      "date_confidence": "reported",
+      "first_seen_at": "2026-07-27T17:38:33.982974+00:00",
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
+    },
+    {
+      "id": "gr-5f80686719467529c2",
+      "company": "MongoDB",
+      "title": "Enterprise Account Executive, Growth (Digital Native)",
+      "location": "Tel Aviv",
+      "posted_at": "2026-12-08T19:28:38+00:00",
+      "url": "https://www.mongodb.com/careers/job/",
+      "score": 99,
+      "israel": true,
+      "tags": [
+        "Enterprise",
+        "Strategic Accounts",
+        "Account Executive",
+        "Key Accounts",
+        "Partnerships"
+      ],
+      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
+      "source": "Greenhouse",
+      "date_confidence": "reported",
+      "first_seen_at": "2026-07-27T17:38:33.982974+00:00",
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
+    },
+    {
+      "id": "gr-2e7e1da1a1c4f4aa1e",
+      "company": "MongoDB",
+      "title": "Commercial Growth Account Executive - Acquisition",
+      "location": "Tel Aviv",
+      "posted_at": "2026-12-08T19:28:38+00:00",
+      "url": "https://www.mongodb.com/careers/job/",
+      "score": 86,
+      "israel": true,
+      "tags": [
+        "Strategic Accounts",
+        "Account Executive",
+        "Regional",
+        "C-Level",
+        "Technology"
+      ],
+      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
+      "source": "Greenhouse",
+      "date_confidence": "reported",
+      "first_seen_at": "2026-08-21T15:55:07.239087+00:00",
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
+    },
     {
       "id": "gr-8d62d2c4db5e287fa6",
       "company": "Cloudflare",
@@ -21,7 +87,7 @@
       "source": "Greenhouse",
       "date_confidence": "reported",
       "first_seen_at": "2026-12-05T01:49:23.872567+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
     },
     {
       "id": "gr-933b589c9f688055d1",
@@ -43,7 +109,7 @@
       "source": "Greenhouse",
       "date_confidence": "reported",
       "first_seen_at": "2026-12-05T01:49:23.872567+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
     },
     {
       "id": "gr-265c825f5fdae75701",
@@ -65,73 +131,7 @@
       "source": "Greenhouse",
       "date_confidence": "reported",
       "first_seen_at": "2026-11-13T22:39:18.157205+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
-    },
-    {
-      "id": "gr-754b83b43e54470609",
-      "company": "MongoDB",
-      "title": "Enterprise Account Executive, Growth",
-      "location": "Israel",
-      "posted_at": "2026-12-03T21:49:09+00:00",
-      "url": "https://www.mongodb.com/careers/job/",
-      "score": 99,
-      "israel": true,
-      "tags": [
-        "Enterprise",
-        "Strategic Accounts",
-        "Account Executive",
-        "Key Accounts",
-        "Partnerships"
-      ],
-      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
-      "source": "Greenhouse",
-      "date_confidence": "reported",
-      "first_seen_at": "2026-07-27T17:38:33.982974+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
-    },
-    {
-      "id": "gr-5f80686719467529c2",
-      "company": "MongoDB",
-      "title": "Enterprise Account Executive, Growth (Digital Native)",
-      "location": "Tel Aviv",
-      "posted_at": "2026-12-03T21:49:09+00:00",
-      "url": "https://www.mongodb.com/careers/job/",
-      "score": 99,
-      "israel": true,
-      "tags": [
-        "Enterprise",
-        "Strategic Accounts",
-        "Account Executive",
-        "Key Accounts",
-        "Partnerships"
-      ],
-      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
-      "source": "Greenhouse",
-      "date_confidence": "reported",
-      "first_seen_at": "2026-07-27T17:38:33.982974+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
-    },
-    {
-      "id": "gr-2e7e1da1a1c4f4aa1e",
-      "company": "MongoDB",
-      "title": "Commercial Growth Account Executive - Acquisition",
-      "location": "Tel Aviv",
-      "posted_at": "2026-12-03T21:49:09+00:00",
-      "url": "https://www.mongodb.com/careers/job/",
-      "score": 86,
-      "israel": true,
-      "tags": [
-        "Strategic Accounts",
-        "Account Executive",
-        "Regional",
-        "C-Level",
-        "Technology"
-      ],
-      "reason": "מכירה וניהול של לקוחות אסטרטגיים · עבודה מול הנהלות ומקבלי החלטות",
-      "source": "Greenhouse",
-      "date_confidence": "reported",
-      "first_seen_at": "2026-08-21T15:55:07.239087+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
     },
     {
       "id": "gr-14e576f256ce4b42c2",
@@ -151,7 +151,7 @@
       "source": "Greenhouse",
       "date_confidence": "reported",
       "first_seen_at": "2026-11-25T14:30:42.533849+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
     },
     {
       "id": "gr-e471c8b5406ee5d61d",
@@ -171,7 +171,7 @@
       "source": "Greenhouse",
       "date_confidence": "reported",
       "first_seen_at": "2026-11-25T14:30:42.533849+00:00",
-      "last_seen_at": "2026-12-08T08:13:57.579857+00:00"
+      "last_seen_at": "2026-12-08T20:30:53.049262+00:00"
     }
   ],
   "source_status": [
@@ -188,43 +188,7 @@
       "matches": 0
     },
     {
-      "company": "MongoDB",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 3
-    },
-    {
       "company": "GitLab",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Elastic",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Lightricks",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Pure Storage",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Melio",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Forter",
       "source": "greenhouse",
       "ok": true,
       "matches": 0
@@ -236,22 +200,46 @@
       "matches": 1
     },
     {
-      "company": "Taboola",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
-      "company": "Via",
-      "source": "greenhouse",
-      "ok": true,
-      "matches": 0
-    },
-    {
       "company": "Cloudflare",
       "source": "greenhouse",
       "ok": true,
       "matches": 2
+    },
+    {
+      "company": "MongoDB",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 3
+    },
+    {
+      "company": "Lightricks",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Melio",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Pure Storage",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Elastic",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Forter",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
     },
     {
       "company": "Riskified",
@@ -260,10 +248,34 @@
       "matches": 2
     },
     {
+      "company": "Via",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Taboola",
+      "source": "greenhouse",
+      "ok": true,
+      "matches": 0
+    },
+    {
       "company": "Yotpo",
       "source": "greenhouse",
       "ok": true,
       "matches": 0
+    },
+    {
+      "company": "HiBob",
+      "source": "greenhouse",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Gong",
+      "source": "greenhouse",
+      "ok": false,
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "company": "Redis",
@@ -278,19 +290,13 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "company": "Gong",
-      "source": "greenhouse",
-      "ok": false,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "company": "Deel",
+      "source": "ashby",
+      "ok": true,
+      "matches": 0
     },
     {
       "company": "DriveNets",
-      "source": "greenhouse",
-      "ok": false,
-      "error": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "company": "HiBob",
       "source": "greenhouse",
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -308,12 +314,6 @@
       "matches": 0
     },
     {
-      "company": "Deel",
-      "source": "ashby",
-      "ok": true,
-      "matches": 0
-    },
-    {
       "company": "Ramp",
       "source": "ashby",
       "ok": true,
@@ -321,6 +321,12 @@
     },
     {
       "company": "Linear",
+      "source": "ashby",
+      "ok": true,
+      "matches": 0
+    },
+    {
+      "company": "Vanta",
       "source": "ashby",
       "ok": true,
       "matches": 0
@@ -336,12 +342,6 @@
       "source": "greenhouse",
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "company": "Vanta",
-      "source": "ashby",
-      "ok": true,
-      "matches": 0
     },
     {
       "company": "WalkMe",
@@ -362,13 +362,13 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "company": "Guesty",
+      "company": "Papaya Global",
       "source": "greenhouse",
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "company": "Papaya Global",
+      "company": "Guesty",
       "source": "greenhouse",
       "ok": false,
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -386,7 +386,7 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "company": "Account Executive",
+      "company": "Strategic Account Manager",
       "source": "linkedin-guest",
       "ok": false,
       "matches": 0,
@@ -395,7 +395,7 @@
       "error": "No cards returned (blocked or markup changed)"
     },
     {
-      "company": "Strategic Account Manager",
+      "company": "Account Executive",
       "source": "linkedin-guest",
       "ok": false,
       "matches": 0,
@@ -413,15 +413,6 @@
       "error": "No cards returned (blocked or markup changed)"
     },
     {
-      "company": "Client Partner",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 0,
-      "error": "No cards returned (blocked or markup changed)"
-    },
-    {
       "company": "Enterprise Account Executive",
       "source": "linkedin-guest",
       "ok": false,
@@ -431,22 +422,13 @@
       "error": "No cards returned (blocked or markup changed)"
     },
     {
-      "company": "Sales Director",
+      "company": "Client Partner",
       "source": "linkedin-guest",
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
-    },
-    {
-      "company": "Business Development Manager",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     },
     {
       "company": "Enterprise Sales",
@@ -454,17 +436,8 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
-    },
-    {
-      "company": "Regional Sales Manager",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     },
     {
       "company": "Sales Executive",
@@ -481,8 +454,8 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     },
     {
       "company": "Alliances Manager",
@@ -490,20 +463,11 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     },
     {
       "company": "Account Director",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 1,
-      "error": null
-    },
-    {
-      "company": "Channel Manager",
       "source": "linkedin-guest",
       "ok": false,
       "matches": 0,
@@ -517,6 +481,60 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "Business Development Manager",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "Sales Director",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "Regional Sales Manager",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "מנהל מכירות",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "מנהל פיתוח עסקי",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
+    },
+    {
+      "company": "Channel Manager",
+      "source": "linkedin-guest",
+      "ok": false,
+      "matches": 0,
+      "candidates": 0,
       "errors": 1,
       "error": null
     },
@@ -526,26 +544,8 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
-    },
-    {
-      "company": "מנהל מכירות",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 1,
-      "error": null
-    },
-    {
-      "company": "מנהל פיתוח עסקי",
-      "source": "linkedin-guest",
-      "ok": false,
-      "matches": 0,
-      "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     },
     {
       "company": "מנהל שותפויות",
@@ -553,8 +553,8 @@
       "ok": false,
       "matches": 0,
       "candidates": 0,
-      "errors": 1,
-      "error": null
+      "errors": 0,
+      "error": "No cards returned (blocked or markup changed)"
     }
   ],
   "summary": {
